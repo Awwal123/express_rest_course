@@ -1,0 +1,22 @@
+{
+  "name": "expressapi",
+  "version": "1.0.0",
+  "description": "express rest api",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "shailendra",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "http-status-codes": "^2.3.0",
+    "mongose": "^0.0.2-security"
+  }
+}
